@@ -1,1 +1,1 @@
-vless://b2cd36ab-6de9-4512-998b-558bbdfa1337@ru-02.corevpn.tech:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ru-02.corevpn.tech&fp=firefox&pbk=I6Ul8bXxxJ21A0kHfHUfDyeKrueKLTfi_grN-pH4NFQ&spx=%2F&type=tcp#CoreVPN
+vless://b2cd36ab-6de9-4512-998b-558bbdfa1337@yt-01.corevpn.tech:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yt-01.corevpn.tech&fp=firefox&pbk=I6Ul8bXxxJ21A0kHfHUfDyeKrueKLTfi_grN-pH4NFQ&spx=%2F&type=tcp#CoreVPN
